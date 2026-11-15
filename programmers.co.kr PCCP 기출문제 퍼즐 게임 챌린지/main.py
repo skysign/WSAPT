@@ -1,7 +1,7 @@
 def solution(diffs, times, limit):
     answer = 0
 
-    left, right = 1, 300000
+    left, right = 1, max(diffs)
     while left <= right:
         mid = (left + right) // 2
         if solve(diffs, times, limit, mid):
