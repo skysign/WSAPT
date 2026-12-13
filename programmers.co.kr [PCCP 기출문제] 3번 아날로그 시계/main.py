@@ -43,9 +43,6 @@ def solution(h1, m1, s1, h2, m2, s2):
             answer += 1
 
         # 초침과 시침이 같은 0도에 있음
-        # if a_h1 == a_m1 or a_h2 == a_m2:
-        # if a_h1 == a_m1 == a_s1 or a_h2 == a_m2 == a_s2:
-        # if a_h1 == a_m1 == a_s1 or a_h2 == a_m2 == a_s2:
         if a_s2 == a_h2 and a_h2 == a_m2:
             answer -= 1
 
